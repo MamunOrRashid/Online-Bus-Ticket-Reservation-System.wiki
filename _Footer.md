@@ -1,1 +1,0 @@
-[Project Vision](https://drive.google.com/open?id=1e1Z8iLg-jxkTDp-0zSQJ97vykSd5yzVF)
