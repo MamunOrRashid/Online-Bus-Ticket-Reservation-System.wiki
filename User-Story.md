@@ -1,6 +1,6 @@
 attached all user stories
 * [Login as a user](https://google.com)
-* [Booking Ticket] (https://google.com)
+* [Booking Ticket](https://google.com)
 * [Cancelling Ticket](https://google.com)
 * [Registration as a user](https://google.com)
 * [Payment](https://drive.google.com/file/d/1eJtfBHLFbPipv1p5ca7gixrSZsK7KRqb/view?usp=sharing)
