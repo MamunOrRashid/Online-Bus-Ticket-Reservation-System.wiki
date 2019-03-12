@@ -1,1 +1,0 @@
-This box store the user's objections.
