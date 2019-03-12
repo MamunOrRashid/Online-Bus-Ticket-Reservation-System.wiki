@@ -1,4 +1,4 @@
-![Project Vision Template](https://drive.google.com/file/d/1addQma37VCn7v0b0szw4u44-i2SIc2xS/view?usp=sharing)
+
 1. [Problem Definition & Background](https://google.com)
 2. [Proposed Solution—Project Goal & Objectives](https://google.com)
 3. [Plan of Work](https://google.com)
