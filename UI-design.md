@@ -6,3 +6,4 @@
 * [Bus Scheduling](https://drive.google.com/file/d/1CaMiWy3d_gYcBoF9taCAMR2KCJpWwGGX/view)
 * [Report problem](https://drive.google.com/file/d/1AnCH7P8F8NGWFAy_doSnapoR5fx8Wfgm/view)
 * [Bus Reservation](https://drive.google.com/file/d/1GDj4vCACVCoRsUAik0TFEuhz1NPBh9QK/view?usp=sharing)
+* [Checking Fare](https://drive.google.com/open?id=1CPwLVyyOG9zFIWEinRShNBja1zSBF-cx)
