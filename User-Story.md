@@ -12,6 +12,6 @@ attached all user stories
 * [Bus Scheduling](https://google.com)
 * [Weight Limitations](https://google.com)
 * [Bus Reservation](https://google.com)
-* [Dashboards](https://google.com)
+* [Dashboards](https://trello.com/c/AsaiYW2j/70-y13-dashboard)
 * [Checking Fare](https://google.com)
 
