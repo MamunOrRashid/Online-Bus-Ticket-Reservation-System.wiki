@@ -1,1 +1,0 @@
-![Online Bus Ticket Booking](https://images.projectsgeek.com/2016/02/Bus-Booking-System.jpg)
