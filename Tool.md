@@ -63,12 +63,15 @@
 
 Continuous integration tools are given below:
 
-*Buildbot:
+##Buildbot:
+***
 
-       *Advantages:
+       ##Advantages:
 
 •	Highly configurable builds
+
 •	Hosted internally
+
 •	Free open source
 •	No external web fonts by default
 •	They build your code and run your tests without your conscious involvement
@@ -79,7 +82,7 @@ Continuous integration tools are given below:
 
 
 
-      *Disadvantages:
+      ##Disadvantages:
 
 •	It's online documentation is very sparse and it is very difficult to find docs for a consistent version number. Most of my gripes are with the Buildbot Website itself more than the product.
 •	Flexibility comes with a cost and you have to be a programmer to do something beyond trivial. Some of Buildbot extensions were hard to customize and reuse
