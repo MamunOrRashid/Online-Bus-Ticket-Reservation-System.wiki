@@ -6,7 +6,7 @@ attached all user stories
 * [Payment](https://drive.google.com/file/d/1eJtfBHLFbPipv1p5ca7gixrSZsK7KRqb/view?usp=sharing)
 * [Complain Box](https://drive.google.com/file/d/1rnI7QG9nyrOrQZIZidPJV6h4xkv1eD5y/view?usp=sharing)
 * [Offer](https://drive.google.com/file/d/1P85OnbetKQDt1NZQirH2KpXKjINMUohf/view?usp=sharing)
-* [Traveler's Rating)(https://drive.google.com/file/d/1HKl6iHIsnpfxf_ZQRQX09sHg-DJzijyx/view?usp=sharing)
+* [Traveler's Rating](https://drive.google.com/file/d/1HKl6iHIsnpfxf_ZQRQX09sHg-DJzijyx/view?usp=sharing)
 * [Notifications](https://google.com)
 * [Providing Accident Insurance](https://google.com)
 * [Bus Scheduling](https://google.com)
