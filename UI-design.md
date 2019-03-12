@@ -9,3 +9,5 @@
 * [Checking Fare](https://drive.google.com/open?id=1CPwLVyyOG9zFIWEinRShNBja1zSBF-cx)
 * [Notification](https://drive.google.com/open?id=14DGUm0J5gOWyN1ySUr62w5PI6-0bq1P9)
 * [ComplainBox](https://drive.google.com/file/d/1KOnX2gHTc2akonDvxX-yRAKH6II8q9R7/view?usp=sharing)
+* [Providing Accident Insurance](https://drive.google.com/file/d/1ioTTW59kCCRHeashXZc-j-YLAzhNul_w/view?usp=sharing)
+* [Traveler's Rating](https://drive.google.com/file/d/1ffSDGfzXr7P-wlZHrzvw6atj4SDyaM_K/view?usp=sharing)
