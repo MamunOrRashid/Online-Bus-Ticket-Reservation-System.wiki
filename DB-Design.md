@@ -12,6 +12,8 @@
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
 * [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
 * [Complain Box](https://drive.google.com/file/d/1HQtejoRZ3WygrQtVH5tYyGDWUGZ8KhNa/view?usp=sharing)
+* [Ticket Information](https://drive.google.com/file/d/1lPLaABtOcm_tqa6xxh1BZtchNfgv9HdI/view?usp=sharing)
+* [Transaction](https://drive.google.com/file/d/116Y1hQiFZ-ihXrtnk-yukUBBOK8DXQjo/view?usp=sharing)
         
 ## Third normal form (3NF)
 `User Table`
@@ -23,4 +25,6 @@
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
 * [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
 * [Complain Box](https://drive.google.com/file/d/1HQtejoRZ3WygrQtVH5tYyGDWUGZ8KhNa/view?usp=sharing)
+* [Transaction](https://drive.google.com/file/d/116Y1hQiFZ-ihXrtnk-yukUBBOK8DXQjo/view?usp=sharing)
+* [Ticket Info](https://drive.google.com/file/d/1lPLaABtOcm_tqa6xxh1BZtchNfgv9HdI/view?usp=sharing)
         
