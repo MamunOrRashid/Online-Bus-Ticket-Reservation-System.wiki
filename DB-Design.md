@@ -5,7 +5,6 @@
 ## Second normal form (2NF) 
 `User Table`        
 
-`Admin Table`
 * [Bus Scheduling](https://drive.google.com/file/d/12jPwAj1RTWl0DZZNmAD_42knYwW9jvTq/view?usp=sharing)
 * [Booking Cancel](https://drive.google.com/file/d/1yKJaRdE_fF8xHy3ZqhGJ5lNzDIR1sQEz/view?usp=sharing)
 * [Registration](https://drive.google.com/file/d/1-RxnZWckT9uI6YFF9x2d5jhV-2I46c2V/view?usp=sharing)
@@ -19,9 +18,6 @@
 
 * [Booking Cancel](https://drive.google.com/file/d/1yKJaRdE_fF8xHy3ZqhGJ5lNzDIR1sQEz/view?usp=sharing)
 * [Bus Scheduling](https://drive.google.com/file/d/12jPwAj1RTWl0DZZNmAD_42knYwW9jvTq/view?usp=sharing)
-
-
-`Admin Table`
 * [Registratio+City](https://drive.google.com/file/d/1cAJA4Yu5WnsoBBiXGyXx2mm5MqZnfHub/view?usp=sharing)
 * [BusInformation](https://drive.google.com/open?id=1FH5skfgwnCmOmhkIl1i2QvCRbvlm6NXO)
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
