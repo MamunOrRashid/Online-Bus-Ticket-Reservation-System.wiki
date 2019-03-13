@@ -1,5 +1,5 @@
 
-*[Payment](https://drive.google.com/file/d/1uBvVotLWX9KqO7g5vc7lsyQ4Y0Ka37BS/view?usp=sharing)
+* [Payment](https://drive.google.com/file/d/1uBvVotLWX9KqO7g5vc7lsyQ4Y0Ka37BS/view?usp=sharing)
 * [Registration](https://drive.google.com/open?id=1upvMt1KVl-V-imeYF2eB_NcSJ0Du0T5s)
 * [Login](https://drive.google.com/open?id=1d4iMpvk5O1ibXAPHBoXCXiApLI3cJRL5)
 * [Dashboard](https://drive.google.com/open?id=160QN9_vzZHim6_9vOtOEBWTlqQ-1eRUF)
