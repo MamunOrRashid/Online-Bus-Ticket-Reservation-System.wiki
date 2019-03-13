@@ -110,5 +110,18 @@ Continuous integration tools are given below:
       ## Disadvantages:
             1.  GitLab is open core and anyone can contribute changes directly to the codebase.
 
+## Jenkins
+* * * 
+      ## Advantages:
+            1.Jenkins is an open-source CI tool written in Java.
+            2. Flexible.
+            3. Jenkins plugin list is very comprehensive.
+            4.  Jenkins prides itself on distributing builds and test loads on multiple machines.
+            5. Easy installation.
+      ## Disadvantages:
+             1. UI Interface is very intuitive.
+             2. Configuration is a bit confusing.
+             3. Errors messages are not very clear about what went wrong.
+
 
  
