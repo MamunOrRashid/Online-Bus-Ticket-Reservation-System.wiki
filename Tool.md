@@ -165,5 +165,20 @@
             2.Location for settings can be re-arranged
             3.API for setting up pipeline
 
-
+##CircleCI
+* * *
+      Advantages:
+                1.Automated testing, building and deploying really helped or project in reaching maximum velocity for the 
+                  scrum teams.
+                2.Generous free plans for open source projects easy to set up plenty of features plenty of customization 
+                   runs quick.
+                3.-Docker support is great when using container based builds -Competitive pricing and free tier -Snappy / 
+                   Responsive UI.
+                4.Circle CI is being trusted by FB for React, and Fastlane.
+     Disadvantages:
+                1.The tutorials are not yet clear. They don't lead from start to workable CI.
+                2. Doesn't allow as many languages and environments out of the box as Travis CI does.
+                3.- config file tends to get verbose and too long .
+                4.Additional containers are a bit pricey. There are other services offering similar products at much lower 
+                  prices.
 
