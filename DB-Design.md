@@ -21,3 +21,6 @@
 * [Registratio+City](https://drive.google.com/file/d/1cAJA4Yu5WnsoBBiXGyXx2mm5MqZnfHub/view?usp=sharing)
 * [BusInformation](https://drive.google.com/open?id=1FH5skfgwnCmOmhkIl1i2QvCRbvlm6NXO)
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
+* [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
+* [Complain Box](https://drive.google.com/file/d/1HQtejoRZ3WygrQtVH5tYyGDWUGZ8KhNa/view?usp=sharing)
+        
