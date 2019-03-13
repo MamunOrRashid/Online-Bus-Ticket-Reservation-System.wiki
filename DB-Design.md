@@ -5,9 +5,9 @@
 ## Second normal form (2NF) 
 `User Table`        
 
+* [Registration](https://drive.google.com/file/d/1-RxnZWckT9uI6YFF9x2d5jhV-2I46c2V/view?usp=sharing)
 * [Bus Scheduling](https://drive.google.com/file/d/1GjwL1Ce6ilUCwD16NjcQIT2EixGpnjQ4/view?usp=sharing)
 * [Booking Cancel](https://drive.google.com/file/d/1vamNrtpt7xkoEZQwSeZqXyVWYHwuUH5g/view?usp=sharing)
-* [Registration](https://drive.google.com/file/d/1-RxnZWckT9uI6YFF9x2d5jhV-2I46c2V/view?usp=sharing)
 * [BusInformation](https://drive.google.com/open?id=1FH5skfgwnCmOmhkIl1i2QvCRbvlm6NXO)
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
 * [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
@@ -16,9 +16,9 @@
 ## Third normal form (3NF)
 `User Table`
 
+* [Registratio+City](https://drive.google.com/file/d/1cAJA4Yu5WnsoBBiXGyXx2mm5MqZnfHub/view?usp=sharing)
 * [Booking Cancel](https://drive.google.com/file/d/1vamNrtpt7xkoEZQwSeZqXyVWYHwuUH5g/view?usp=sharing)
 * [Bus Scheduling](https://drive.google.com/file/d/1GjwL1Ce6ilUCwD16NjcQIT2EixGpnjQ4/view?usp=sharing)
-* [Registratio+City](https://drive.google.com/file/d/1cAJA4Yu5WnsoBBiXGyXx2mm5MqZnfHub/view?usp=sharing)
 * [BusInformation](https://drive.google.com/open?id=1FH5skfgwnCmOmhkIl1i2QvCRbvlm6NXO)
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
 * [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
