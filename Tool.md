@@ -123,5 +123,19 @@ Continuous integration tools are given below:
              2. Configuration is a bit confusing.
              3. Errors messages are not very clear about what went wrong.
 
+## Tarvis
+* * *
+     ## Advantages:
+             1.Comes with free cloud-based hosting that requires no maintenance or administration
+             2.Capable of running tests on Linux and Mac OS X simultaneously
+             3.Supports the following languages: Android, C, C#, C++, Clojure, Crystal, D, Dart, Erlang, Elixir, F#, Go, 
+               Groovy, Haskell, Haxe, Java, JavaScript (with Node.js), Julia, Objective-C, Perl, Perl6, PHP, Python, R, 
+               Ruby, Rust, Scala, Smalltalk and Visual Basic
 
- 
+             4.Lightweight and easy to set up
+             5.Free for open source projects
+             6.No dedicated server needed
+             7.Build matrix feature
+## Disadvantages:
+             1.Enterprise plans come with a cost
+             2.Limited options for customization
