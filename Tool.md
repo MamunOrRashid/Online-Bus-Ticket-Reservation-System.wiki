@@ -60,9 +60,7 @@
 
 
 
-
-Continuous integration tools are given below:
-
+`Continuous integration tools are given below:`
 ## Buildbot:
 
 
