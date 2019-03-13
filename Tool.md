@@ -181,4 +181,11 @@
                 3.- config file tends to get verbose and too long .
                 4.Additional containers are a bit pricey. There are other services offering similar products at much lower 
                   prices.
-
+## Codeship
+        Advantages:
+                1.The Codeship CI tool belongs to CloudBee, which also has Jenkins in its portfolio.
+                2.The program is available in two different versions:Basic and Pro.
+                3.The Basic version offers an easy-to-use web interface.
+                4. The Pro version is configured with files in the repository.
+       Disadvantages:
+                1.Free for up to 100 builds per month for one test pipeline, Otherwise costs $75-1,500 per month.
