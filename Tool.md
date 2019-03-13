@@ -207,3 +207,6 @@
                  2.Can sign in with your source control credentials. No need to create an account.
                  3.Build Docker images, push to a Docker registry, or even run Docker compose. one can also deploy to any 
                    Container service of one's choice.
+       Disadvantages:
+                 1.Currently, Shippable does not allow for build artifacts to be natively deployed to S3.
+                 2. Although it is doable with config file, it is harder to achieve.
