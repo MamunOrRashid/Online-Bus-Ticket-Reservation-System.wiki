@@ -201,3 +201,9 @@
                     will attempt to deploy again. Usually, after 2-3 times it will work.
                  2.They could improve their pricing model for smaller teams.
                  3.The soon-to-be lack of a cloud solution loose customer. 
+## Shippable
+       Advantages:
+                 1.Merge confidently knowing that your build won't break after merging a pull request.
+                 2.Can sign in with your source control credentials. No need to create an account.
+                 3.Build Docker images, push to a Docker registry, or even run Docker compose. one can also deploy to any 
+                   Container service of one's choice.
