@@ -1,5 +1,6 @@
 ## First normal form (1NF) 
 `User Table` 
+(https://drive.google.com/file/d/1U3jmO7VNStMDM9hroQ2ziMY0uRQWmTLs/view?usp=sharing)
 
 ## Second normal form (2NF) 
 `User Table`        
@@ -9,8 +10,8 @@
 * [Registration](https://drive.google.com/file/d/1-RxnZWckT9uI6YFF9x2d5jhV-2I46c2V/view?usp=sharing)
 * [BusInformation](https://drive.google.com/open?id=1FH5skfgwnCmOmhkIl1i2QvCRbvlm6NXO)
 * [BookingInformation](https://drive.google.com/open?id=1usuwEDHYK4oGnrEt0Ibh_-h5H7onRMWN)
-* [Admin registration info](https://drive.google.com/open?id=1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa)
-* [Complain Box](https://drive.google.com/open?id=1HQtejoRZ3WygrQtVH5tYyGDWUGZ8KhNa)
+* [Admin registration info](https://drive.google.com/file/d/1WZ4ixxhY0bdPY42HnzA2EMsO4yV7imRa/view?usp=sharing)
+* [Complain Box](https://drive.google.com/file/d/1HQtejoRZ3WygrQtVH5tYyGDWUGZ8KhNa/view?usp=sharing)
         
 ## Third normal form (3NF)
 `User Table`
