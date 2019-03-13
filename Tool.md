@@ -191,10 +191,11 @@
                 1.Free for up to 100 builds per month for one test pipeline, Otherwise costs $75-1,500 per month.
 ## Bamboo
        Advantages :
-                 1.Build Automation
-                 2.Continuous Integration
-                 3.Configuration Management
-                 4.Continuous Deployment
+                 1.Build Automation.
+                 2.Continuous Integration.
+                 3.Configuration Management.
+                 4.Continuous Deployment.
+                 5.Platforms: Windows, Linux, Mac, Solaris.
         Disadvantages:
                  1.The build plans seem to fail quite frequently. This occurs for no apparent reason. If it fails once, we 
                     will attempt to deploy again. Usually, after 2-3 times it will work.
