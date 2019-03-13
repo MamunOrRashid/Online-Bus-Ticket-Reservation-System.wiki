@@ -212,5 +212,16 @@
                  2. Although it is doable with config file, it is harder to achieve.
 ## Buildkite
         Advantages:
-                 1.No spreadsheet pricing tables, just one plan that includes everything for a very reasonable price.
-                 2.It is flexible .So it can run any kind of task and as such is not restricted to deployments.
+                 1.The Buildkite agent runs on Windows, OSX and Linux. You can also use the Docker container to run nodes 
+                   or clusters on any container-enabled platform.
+                 2.Integrates with GitHub and other source control tools, to enable you to implement versioning, forking 
+                    and other standard SCM functionality.
+                 3. Buildkite supports many different programming languages, such as Ruby, Haskell, Java and .NET
+                 4. It never accesses your source code, meaning that your custom development and intellectual property are 
+                    secure.
+       Disadvantages:
+                 1.The Buildkite agents communicate with the Buildkite API to poll for work. Network connectivity issues 
+                   may impact your builds or testing.
+                 2.While there is a free option for open-source projects, students and teaching organizations, there is a 
+                   per-user monthly cost to use the software.
+                 3. Service-level agreements are not available in the standard plan. They require the Enterprise Plan.
