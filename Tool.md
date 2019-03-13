@@ -100,5 +100,15 @@ Continuous integration tools are given below:
 
 •	Debugging not easy
 
+## GitLab CI
+
+* * * 
+      ## Advantages:
+            1. It is an integral part of the open-source Rails project GitLab and a free hosted service.
+            2. It  can run on Windows, Linux, OSX, FreeBSD, and Docker.
+            3. It can run multiple jobs concurrently.
+      ## Disadvantages:
+            1.  GitLab is open core and anyone can contribute changes directly to the codebase.
+
 
  
