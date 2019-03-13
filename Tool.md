@@ -165,6 +165,5 @@
             2.Location for settings can be re-arranged
             3.API for setting up pipeline
 
-## Continuous integration tools
-`Continuous integration Tools are given below: `
+
 
