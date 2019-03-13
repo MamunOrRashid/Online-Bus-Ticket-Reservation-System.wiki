@@ -165,3 +165,12 @@
 
 ## Continuous integration tools
 `Continuous integration Tools are given below: `
+***
+#Jenkins
+       Advantages:
+                1. Open source and easy installation.
+                1.Wide range of plugin base support.
+                2.Plays well with Linux, Windows and Mac OSX build machines.
+                3.Ability to tie into other tools such as instant messaging apps/programs to get up-to-date information or 
+                  broadcasts of when a build has started/completed.
+                4.
