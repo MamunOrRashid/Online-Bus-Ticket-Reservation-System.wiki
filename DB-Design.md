@@ -1,3 +1,7 @@
+![Normalization](http://www.complexsql.com/wp-content/uploads/2017/04/Database-Normalization.jpg)
+
+***
+
 ## First normal form (1NF) 
 `User Table` 
 * [Online bus reservation System](https://drive.google.com/file/d/1U3jmO7VNStMDM9hroQ2ziMY0uRQWmTLs/view?usp=sharing)
