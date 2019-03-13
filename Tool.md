@@ -61,8 +61,35 @@
         3. Works with CodeRush, TestDriven.NET, ReSharper and Xamarin.
    * Disadvantage:
         1. XUnit does not appear to have explicit built-in support for external data source-based testing.
+## EMMA
+*Advantages:
+         1.EMMA is an open-source toolkit for analyzing and reporting code written in Java language.
+         2.Emma support coverage types like method, line, basic block.
+         3.It is Java-based so it is without external library dependencies and can access the source code.
 
+##JTest
+*Advantages:
+        1.JTest is Unit Testing solution developed and designed by Parasoft
+        2.It is highly used for testing Java application and supports static code analysis
+        3.It also includes data flow static analysis, metrics analysis, run-time error detection etc.
+        4.JTest also performs regression testing, end-to-end functional and load testing for complex application
 
+## Mockito:
+ * Advantages:
+	1.No need to write mock objects on your own.
+        2.Renaming interface method names or reordering parameters will not break the test code as Mocks are created at 
+          runtime.
+	3.Supports return values.
+        4.Supports exceptions.
+        5.Supports check on order of method calls.
+        6.Supports creating mocks using annotation.
+
+ * Disadvantages: 
+	1.Cannot mock final classes
+        2.Cannot mock final methods - their real behavior is executed without any exception. Mockito cannot warn you about 
+          mocking final methods so be vigilant.
+	3.Cannot mock static methods.
+        4.Cannot mock constructors.
 
 
 ## Continuous integration tools
