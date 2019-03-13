@@ -165,7 +165,7 @@
             2.Location for settings can be re-arranged
             3.API for setting up pipeline
 
-##CircleCI
+## CircleCI
 * * *
       Advantages:
                 1.Automated testing, building and deploying really helped or project in reaching maximum velocity for the 
@@ -210,3 +210,7 @@
        Disadvantages:
                  1.Currently, Shippable does not allow for build artifacts to be natively deployed to S3.
                  2. Although it is doable with config file, it is harder to achieve.
+## Buildkite
+        Advantages:
+                 1.No spreadsheet pricing tables, just one plan that includes everything for a very reasonable price.
+                 2.It is flexible .So it can run any kind of task and as such is not restricted to deployments.
