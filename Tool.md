@@ -91,6 +91,13 @@
 	     3.Cannot mock static methods.
              4.Cannot mock constructors.
 
+## Arquillian
+
+* * Advantages:
+         1. Arquillian is a highly innovative and extendible testing platform for JVM that allows developers to easily create automated integration.
+           2.Arquillian integrates with familiar testing frameworks such as JUnit 4, TestNG 5 and allows tests to be launched using existing IDE, and because of its modular design it is capable of running Ant and Maven test plugins.
+* *  Disadvantages:
+         1.
 
 ## Continuous integration tools
 `Continuous integration Tools are given below: `
