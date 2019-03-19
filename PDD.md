@@ -10,4 +10,4 @@
 6. [Project Monitoring & Evaluation](https://trello.com/c/638Eeffq/16-6-project-monitoring-evaluation)
 7. [Budget & Funding Plan]()
 8. [Risk, Assumptions, Software Development Process](https://trello.com/c/7dZtP4PK/18-8-risk-assumptions-software-development-process)
-9. [Team Details](https://www.dropbox.com/s/le67mt26arans8g/PDD-09.docx?dl=0)
+9. [Team Details](https://drive.google.com/file/d/1_K1kKEOjut-hXJRT_SjHxIZ_51UW1JXR/view?usp=sharing)
