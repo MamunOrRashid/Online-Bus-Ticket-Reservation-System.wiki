@@ -83,7 +83,7 @@ The goal of our “Online Bus Reservation System” project is to provide more e
 *	To find and get the information needed easily in case of confirmation and for records.
 
 *** 
-Requirements:
+**Requirements:**
 *	Common language: English
 *	Easily understandable by customer.
 *	Customer developed.
@@ -92,13 +92,13 @@ Requirements:
 *	Provide guidance to technical staff.
 ***
 **Project Deliverables:**
-'Included:
+
+Included:
 *        More convenient system on online bus booking.
 *        A well payment system for client’s customers.
 *        A feasibility study.
-
-*Excluded:*
-•	Implementation of the feasibility study recommendations.
+Excluded:
+*	Implementation of the feasibility study recommendations.
 
 **Project non-goals (what is out of scope):**
 
