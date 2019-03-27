@@ -92,11 +92,10 @@ The goal of our “Online Bus Reservation System” project is to provide more e
 *	Provide guidance to technical staff.
 ***
 **Project Deliverables:**
-
 Included:
-*        More convenient system on online bus booking.
-*        A well payment system for client’s customers.
-*        A feasibility study.
+*       More convenient system on online bus booking.
+*       A well payment system for client’s customers.
+*       A feasibility study.
 Excluded:
 *	Implementation of the feasibility study recommendations.
 
