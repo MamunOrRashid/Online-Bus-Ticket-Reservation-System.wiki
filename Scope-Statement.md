@@ -18,9 +18,14 @@
 
 ***
 `Project assumption and risks:`
-  Assumption:
-  Risks:
-* `Risk:`
+`Assumption:`
+* The current paper reservation form is the basis of design of the new online reservations.
+* The nature of the online application requires client/server architecture, network hardware and software, server hardware and software, database software, and development software.
+* The new system will show the inventory in real-time and show future returns, which will allow users to make reservations accordingly.
+* Additional training of staff is foreseen for staff to handle new protocols, hardware, and software.
+* All users are well educated and have enough knowledge about internet.
+
+`Risk:`
 * System must be secure
 * Too many people using the system and server goes down.
 * System collapses suddenly.
