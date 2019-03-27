@@ -44,13 +44,13 @@
 
 1. **Key Milestones**                         **Start Date**                           **End Date**
 
-1.  Requirement                               From  10 january,2019                     To 15 january,2019
-1. Analysis
-1. Software Model                             From 16 january,2019                      To 20 january,2019
-1. (use cases)
-1. Analysis of technical                      From 21 january,2019                      To 25 january,2019
-1. requirements
-1. System Design                              From 26 january,2019                      To 10 February,2019
-1.  (Diagrams)
-1. System prototype                           From 11 February,2019                     To 20 February,2019
-1. System Development                         From 21 February,2019                     To 10 June,2019
+ *Requirement                               From  10 january,2019                     To 15 january,2019
+  Analysis
+ *Software Model                             From 16 january,2019                      To 20 january,2019
+(use cases)
+ *Analysis of technical                      From 21 january,2019                      To 25 january,2019
+  requirements
+* System Design                              From 26 january,2019                      To 10 February,2019
+ (Diagrams)
+* System prototype                           From 11 February,2019                     To 20 February,2019
+* System Development                         From 21 February,2019                     To 10 June,2019
