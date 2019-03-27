@@ -5,7 +5,7 @@
 
 **Our Project Milestone:**
 
-1. **Key Milestones**                         ** Start Date **                           **End Date**
+1. **Key Milestones**                         **Start Date**                           **End Date**
 
 1.  Requirement                                10 january,2019                          15 january,2019
 1. Analysis
