@@ -10,3 +10,8 @@
 2. User acceptance testing (UAT) has been completed, and the Senior User/Project Executive has signed off on user acceptance testing.
 3. All requirements have been formally approved.
 4. Business Continuity Plan (BCP) is in place to be used in situations where the IT system is unavailable, for whatever reason.  
+
+***
+`Approved change request:`
+1. For valid user change request is accepted.
+2. otherwise not accepted.
