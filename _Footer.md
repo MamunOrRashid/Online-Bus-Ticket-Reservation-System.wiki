@@ -5,15 +5,15 @@
 
 Our Project Milestone:
 
-**Key Milestones**             ** Start Date **              **End Date**
-\n(1) Requirement               10 january,2019             15 january,2019
-Analysis
-(2) Software Model            16 january,2019             20 january,2019
-(use cases)
-(3)Analysis of technical      21 january,2019             25 january,2019
-requirements
-(4) System Design             26 january,2019             10 February,2019
- (Diagrams)
-(5) System prototype          11 February,2019            20 February,2019
-(6)System Development          21 February,2019           10 June,2019
+1. **Key Milestones**             ** Start Date **              **End Date**
+1. (1) Requirement               10 january,2019             15 january,2019
+1. Analysis
+1. (2) Software Model            16 january,2019             20 january,2019
+1. (use cases)
+1. (3)Analysis of technical      21 january,2019             25 january,2019
+1. requirements
+1. (4) System Design             26 january,2019             10 February,2019
+1.  (Diagrams)
+1. (5) System prototype          11 February,2019            20 February,2019
+1. (6)System Development          21 February,2019           10 June,2019
 
