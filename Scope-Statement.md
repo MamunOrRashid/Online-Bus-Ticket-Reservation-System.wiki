@@ -71,8 +71,10 @@ Cost estimating is the practice of forecasting the cost of completing a project 
 ***
 
 **Project Goals and Objectives:**
+
 **Goal:**
 The goal of our “Online Bus Reservation System” project is to provide more easier and a secured bus reservation system from home or from anywhere without any trouble.
+
 **Objectives:**
 
 *	To change the manual transaction and provide an electronic system that will help both the management and passenger 
@@ -90,14 +92,14 @@ Requirements:
 *	Provide guidance to technical staff.
 ***
 **Project Deliverables:**
-'Included:'
-	* More convenient system on online bus booking.
-	* A well payment system for client’s customers.
-	* A feasibility study.
+'Included:
+*        More convenient system on online bus booking.
+*        A well payment system for client’s customers.
+*        A feasibility study.
 
-'Excluded:'
+*Excluded:*
 •	Implementation of the feasibility study recommendations.
 
 **Project non-goals (what is out of scope):**
-***
+
 The online bus reservation system will only take the service of the client. Proponent must be able to provide the updates, maintenance and upgrades for the website. Future developers will take full responsibilities about the new features of the project.
