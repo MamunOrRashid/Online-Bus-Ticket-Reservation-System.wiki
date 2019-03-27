@@ -15,3 +15,16 @@
 `Approved change request:`
 1. For valid user change request is accepted.
 2. otherwise not accepted.
+
+***
+`Project assumption and risks:`
+  Assumption:
+  Risks:
+* `Risk:`
+* System must be secure
+* Too many people using the system and server goes down.
+* System collapses suddenly.
+* After payment if the bus gets delayed.
+* Payment is done but ticket not booked.
+* Ticket cancelled but the customer does not get the refund
+
