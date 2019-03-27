@@ -6,7 +6,7 @@
 Our Project Milestone:
 
 **Key Milestones**             ** Start Date **              **End Date**
-(1) Requirement               10 january,2019             15 january,2019
+\n(1) Requirement               10 january,2019             15 january,2019
 Analysis
 (2) Software Model            16 january,2019             20 january,2019
 (use cases)
