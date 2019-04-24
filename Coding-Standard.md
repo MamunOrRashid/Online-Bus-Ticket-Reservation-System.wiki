@@ -12,39 +12,36 @@ Java uses CamelCase as a practice for writing names of methods, variables, class
 				 void speedUp(int increment);
 				 void applyBrakes(int decrement);
 3. Variables: Variable names should be short yet meaningful.
-    • Should not start with underscore(‘_’) or dollar sign ‘$’ characters.
-    • Should be mnemonic i.e, designed to indicate to the casual observer the intent of its use.
-    • One-character variable names should be avoided except for temporary variables.
-    • Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.
+    *  Should not start with underscore(‘_’) or dollar sign ‘$’ characters.
+    * Should be mnemonic i.e, designed to indicate to the casual observer the intent of its use.
+    * One-character variable names should be avoided except for temporary variables.
+    * Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.
          Examples:
 
-          			 // variables for MountainBike class
-  				  int speed = 0;
-			          int gear = 1;
-                                  Private field   datatype_listItem
-                                  Variable        datatype_listOfValues
-                                  text field id name used in swing : name_uiName
-                                  Parameter       typeName
+  		  int speed = 0;
+                  int gear = 1;
+                  Private field   datatype_listItem
+                  Variable        datatype_listOfValues
+                  text field id name used in swing : name_uiName
+                  Parameter       typeName
 
 4. Constant variables:
-    • Should be all uppercase with words separated by underscores (“_”).
-    • There are various constants used in predefined classes like Float, Long, String etc.
-Examples:
-static final int MIN_WIDTH = 4;
-
-// Some  Constant variables used in predefined Float class
-public static final float POSITIVE_INFINITY = 1.0f / 0.0f;
-public static final float NEGATIVE_INFINITY = -1.0f / 0.0f;
-public static final float NaN = 0.0f / 0.0f;
+    * Should be all uppercase with words separated by underscores (“_”).
+    * There are various constants used in predefined classes like Float, Long, String etc.
+            Examples:
+                  static final int MIN_WIDTH = 4;
+                  public static final float POSITIVE_INFINITY = 1.0f / 0.0f;
+                  public static final float NEGATIVE_INFINITY = -1.0f / 0.0f;
+                  public static final float NaN = 0.0f / 0.0f;
 5. Packages:
-    • The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, like com, edu, gov, mil, net, org.
-    • Subsequent components of the package name vary according to an organisation’s own internal naming conventions.
-Examples:
-com.sun.eng
-com.apple.quicktime.v2
+    * The prefix of a unique package name is always written in all-lowercase ASCII letters and should be one of the top-level domain names, like com, edu, gov, mil, net, org.
+    * Subsequent components of the package name vary according to an organisation’s own internal naming conventions.
+           Examples:
+                     com.sun.eng
+                     com.apple.quicktime.v2
 
-// java.lang packet in JDK
-java.lang
+           // java.lang packet in JDK
+                     java.lang
 
 
 
