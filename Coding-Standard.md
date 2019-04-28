@@ -22,8 +22,10 @@ Java uses CamelCase as a practice for writing names of methods, variables, class
                   int gear = 1;
                   Private field   datatype_listItem
                   Variable        datatype_listOfValues
-                  text field id name used in swing : name_uiName
-                  Parameter       typeName
+                  Swing :
+                        EditText: etName_uiName Example: etUserName_login
+                        Button: btnName_uiName  Example: btnCreate_backToLogin 
+              
 
 4. Constant variables:
     * Should be all uppercase with words separated by underscores (“_”).
