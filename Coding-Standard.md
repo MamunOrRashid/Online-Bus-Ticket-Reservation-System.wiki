@@ -1,6 +1,6 @@
                   `Java Naming Conventions`
 
-Java uses CamelCase as a practice for writing names of methods, variables, classes, packages and constants.
+
 1. Classes and Interfaces : Class names should be nouns, in mixed case with the first letter of each internal word capitalised. Interfaces name should also be capitalised just like class names.
                          interface  Bicycle
                          class MountainBike implements Bicyle
