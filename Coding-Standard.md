@@ -18,8 +18,8 @@
     * Common names for temporary variables are i, j, k, m, and n for integers; c, d, and e for characters.
          Examples:
 
-  		  int speed = 0;
-                  int gear = 1;
+  		  int i_speed = 0;
+                  int i_gear = 1;
                   Private field   datatype_listItem
                   Variable        datatype_listOfValues
                   Swing :
