@@ -157,6 +157,7 @@
             3. Jenkins plugin list is very comprehensive.
             4.  Jenkins prides itself on distributing builds and test loads on multiple machines.
             5. Easy installation.
+            6. Open source with great support
       ## Disadvantages:
              1. UI Interface is very intuitive.
              2. Configuration is a bit confusing.
