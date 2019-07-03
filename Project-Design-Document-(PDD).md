@@ -1,4 +1,4 @@
-![Project Vision Template](https://github.com/MamunOrRashid/incomeTax/blob/master/pdd.png)
+![Project Vision Template](https://raw.githubusercontent.com/MamunOrRashid/incomeTax/master/pdd.png)
 
 ***
 
